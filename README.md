@@ -33,6 +33,7 @@ Software engineer and team lead with 15 years of experience. I have worked in pr
 - [json_encode() in php-src, autumn 2026: where the time goes and what is on the table](https://artukrainskiy.github.io/posts/json-encode-utf8-autumn-2026/)
 - [php-src's benchmark CI, read as a history](https://github.com/ArtUkrainskiy/php-src-bench/tree/main/reports/php-benchmark-history) — 7,024 master commits of callgrind results, plotted.
 
+<!--
 #### Open source
 
 **[php-src](https://github.com/php/php-src)** — performance and correctness of the PHP interpreter. I measure changes on several CPUs and compilers, check the output against master, and report regressions next to gains. I also review other contributors' PRs.
@@ -40,7 +41,7 @@ Software engineer and team lead with 15 years of experience. I have worked in pr
 **[php-src-bench](https://github.com/ArtUkrainskiy/php-src-bench)** — the A/B benchmark tool behind that work. Public reports include the comparison, full tables, output verification and commands to reproduce.
 
 **[web-request-cost](https://github.com/ArtUkrainskiy/web-request-cost)** — CPU and memory per request of 12 web stacks (PHP-FPM, FrankenPHP, RoadRunner, Swoole, Go, Node.js, .NET, Java and others) on PostgreSQL and MySQL, with every raw record.
-
+-->
 #### Security advisories
 
 Reported vulnerabilities in the PHP interpreter.
