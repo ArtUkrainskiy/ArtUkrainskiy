@@ -41,6 +41,15 @@ Software engineer and team lead with 15 years of experience. I have worked in pr
 
 **[web-request-cost](https://github.com/ArtUkrainskiy/web-request-cost)** — CPU and memory per request of 12 web stacks (PHP-FPM, FrankenPHP, RoadRunner, Swoole, Go, Node.js, .NET, Java and others) on PostgreSQL and MySQL, with every raw record.
 
+#### Security advisories
+
+Reported vulnerabilities in the PHP interpreter.
+
+| CVE | Severity | Vulnerability |
+|---|---|---|
+| [CVE-2026-128988](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp) | **Critical (9.2)** | Shell escaping bypass with legacy character sets can lead to command injection |
+| [CVE-2026-150185](https://github.com/php/php-src/security/advisories/GHSA-m3cg-vcm6-v2vc) | **High (8.7)** | Stale multibyte state in shell escaping can hang requests on ZTS builds |
+
 #### RFC
 
 - [Prepared Literal String Matching and Replacement](https://wiki.php.net/rfc/prepared_literal_string_matching) · [discussion](https://news-web.php.net/php.internals/133028)
